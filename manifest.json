@@ -1,0 +1,9 @@
+{
+    "id":  "isbn-crawler",
+    "name":  "ISBN Crawler",
+    "version":  "0.1.0",
+    "minAppVersion":  "1.0.0",
+    "description":  "Use an ISBN template note to fetch metadata and generate book pages.",
+    "author":  "lester",
+    "isDesktopOnly":  false
+}
